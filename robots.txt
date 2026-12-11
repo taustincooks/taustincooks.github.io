@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://weeknight-skillet.com/sitemap1.xml
